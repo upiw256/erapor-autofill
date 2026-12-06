@@ -1,0 +1,16 @@
+# Secrets and local configuration
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local runtime files and caches
+**/node_modules/
+**/.wrangler/
+.wrangler-config/
+.npm-cache/
+*.log
+
+# Generated extension packages
+*.zip

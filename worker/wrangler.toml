@@ -1,0 +1,9 @@
+name = "erapor-license"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "erapor-licenses"
+database_id = "cc51dc56-e3ef-4fdc-a9da-1af65ef2a2e1"
+migrations_dir = "migrations"

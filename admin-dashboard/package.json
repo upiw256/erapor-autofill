@@ -1,0 +1,12 @@
+{
+  "name": "erapor-admin-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Panel admin pendaftaran e-Rapor AutoFill",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

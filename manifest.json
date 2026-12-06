@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "e-Rapor AutoFill Data Siswa",
+  "version": "1.0",
+  "description": "Isi otomatis data pelengkap siswa e-Rapor dari Excel berdasarkan NISN",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://*.workers.dev/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://app.sman1margaasih.sch.id/data_siswa*"],
+      "js": ["content.js"]
+    }
+  ]
+}

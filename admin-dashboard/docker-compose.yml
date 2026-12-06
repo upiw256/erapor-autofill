@@ -1,0 +1,14 @@
+services:
+  admin-dashboard:
+    build: .
+    container_name: erapor-admin-dashboard
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 8788
+      COOKIE_SECURE: "true"
+    ports:
+      - "127.0.0.1:8788:8788"
